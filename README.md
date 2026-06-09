@@ -1,13 +1,5 @@
 # videocut
 
-
-[![Build Status](https://github.com/vearutop/videocut/workflows/test-unit/badge.svg)](https://github.com/vearutop/videocut/actions?query=branch%3Amaster+workflow%3Atest-unit)
-[![Coverage Status](https://codecov.io/gh/vearutop/videocut/branch/master/graph/badge.svg)](https://codecov.io/gh/vearutop/videocut)
-[![GoDevDoc](https://img.shields.io/badge/dev-doc-00ADD8?logo=go)](https://pkg.go.dev/github.com/vearutop/videocut)
-[![Time Tracker](https://wakatime.com/badge/github/vearutop/videocut.svg)](https://wakatime.com/badge/github/vearutop/videocut)
-![Code lines](https://sloc.xyz/github/vearutop/videocut/?category=code)
-![Comments](https://sloc.xyz/github/vearutop/videocut/?category=comments)
-
 `videocut` is a small ffmpeg wrapper for GoPro-style video workflows.
 
 ## Install
